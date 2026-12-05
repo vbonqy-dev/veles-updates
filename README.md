@@ -2,13 +2,17 @@
 
 # Veles
 
+Голосовой ИИ-помощник для Windows. С Велесом можно разговаривать, управлять компьютером и собирать свои команды из блоков.
+
 <img width="900" alt="Главная страница Veles" src="https://github.com/user-attachments/assets/27d48e8a-d729-41a6-b90c-9471c07c7eb6" />
 
 <br/><br/>
 
 [![Скачать VelesSetup.exe](https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-VelesSetup.exe-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/vbonqy-dev/veles-updates/releases/latest/download/VelesSetup.exe)
 [![Скачать в ZIP](https://img.shields.io/badge/%D0%92%20%D0%B0%D1%80%D1%85%D0%B8%D0%B2%D0%B5-VelesSetup.zip-555555?style=for-the-badge&logo=files&logoColor=white)](https://github.com/vbonqy-dev/veles-updates/releases/latest/download/VelesSetup.zip)
-[![Инструкции](https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-Instructions.zip-555555?style=for-the-badge&logo=bookstack&logoColor=white)](https://github.com/vbonqy-dev/veles-updates/releases/latest/download/Instructions.zip)
+[![Инструкции](https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-instrucctions.zip-555555?style=for-the-badge&logo=bookstack&logoColor=white)](https://github.com/vbonqy-dev/veles-updates/releases/latest/download/instrucctions.zip)
+
+[Сайт Veles](https://veles-assistant.ru/) · [Telegram-канал разработчика](https://t.me/VbonqyDeveloper) · [Telegram-бот Veles](https://t.me/velesassistant_bot)
 
 </div>
 
@@ -18,19 +22,20 @@
 
 | | |
 |---|---|
-| 🎙️ **Голосовые команды** | даже в трее и в игре |
+| 🎙️ **Голосовые команды** | Велес принимает команды, даже когда окно свёрнуто или открыта игра. |
+| 💬 **Ответы в чате и голосом** | При выключенной озвучке ответ можно прочитать рядом с кружком. Полный словарь ударений доступен для отдельной загрузки. |
 | 🧠 **Работает с вашими нейросетями** | своя на компьютере или облачная |
 | 🖥️ **Управление компьютером** | программы, игры, папки, сайты, громкость, поиск файлов |
 | 🎵 **Музыка** | управление музыкой и плеерами |
 | ⏰ **Время и дела** | таймеры, будильники, напоминания, заметки |
 | 📊 **Сведения** | погода, курсы валют, загрузка процессора, памяти и видеокарты |
-| 🧩 **Свои команды** | в «Модулях», с импортом и экспортом |
+| 🧩 **Свои команды** | В редакторе «Модули» можно выбрать триггер, задать условие и связать действия. Например, спросить, включить ли музыку, и дождаться ответа. Готовые команды можно импортировать и экспортировать. |
 
 ## 📥 Скачать
 
 - [**Скачать установщик (VelesSetup.exe)**](https://github.com/vbonqy-dev/veles-updates/releases/latest/download/VelesSetup.exe)
 - [**Скачать в архиве ZIP (VelesSetup.zip)**](https://github.com/vbonqy-dev/veles-updates/releases/latest/download/VelesSetup.zip) — если браузер не даёт скачать .exe. В архиве только установщик.
-- [**Инструкции (Instructions.zip)**](https://github.com/vbonqy-dev/veles-updates/releases/latest/download/Instructions.zip) — установка и решения частых проблем.
+- [**Инструкции (instrucctions.zip)**](https://github.com/vbonqy-dev/veles-updates/releases/latest/download/instrucctions.zip) — установка и решения частых проблем.
 
 Все версии и список изменений — на странице [Releases](https://github.com/vbonqy-dev/veles-updates/releases).
 
@@ -45,7 +50,7 @@
 > [!NOTE]
 > Дальше Veles обновляется сам — присутствует автообновление.
 
-Подробная инструкция и решения частых проблем — в архиве [`Instructions.zip`](https://github.com/vbonqy-dev/veles-updates/releases/latest/download/Instructions.zip).
+Подробная инструкция и решения частых проблем — в архиве [`instrucctions.zip`](https://github.com/vbonqy-dev/veles-updates/releases/latest/download/instrucctions.zip).
 
 ## 💻 Требования
 
