@@ -1,9 +1,6 @@
 <div align="center">
 
 # Veles
-
-Голосовой ИИ-помощник для Windows. С Велесом можно разговаривать, управлять компьютером и собирать свои команды из блоков.
-
 <img width="900" alt="Главная страница Veles" src="https://github.com/user-attachments/assets/27d48e8a-d729-41a6-b90c-9471c07c7eb6" />
 
 <br/><br/>
