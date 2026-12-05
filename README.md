@@ -9,7 +9,7 @@
 [![Скачать в ZIP](https://img.shields.io/badge/%D0%92%20%D0%B0%D1%80%D1%85%D0%B8%D0%B2%D0%B5-VelesSetup.zip-555555?style=for-the-badge&logo=files&logoColor=white)](https://github.com/vbonqy-dev/veles-updates/releases/latest/download/VelesSetup.zip)
 [![Инструкции](https://img.shields.io/badge/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8-instrucctions.zip-555555?style=for-the-badge&logo=bookstack&logoColor=white)](https://github.com/vbonqy-dev/veles-updates/releases/latest/download/instrucctions.zip)
 
-[Сайт Veles](https://veles-assistant.ru/) · [Telegram-канал разработчика](https://t.me/VbonqyDeveloper) · [Telegram-бот Veles](https://t.me/velesassistant_bot)
+[Сайт Veles](https://veles-assistant.ru/) · [Telegram-канал разработчика](https://t.me/VbonqyDeveloper) · [Купить ключ](https://t.me/velesassistant_bot)
 
 </div>
 
