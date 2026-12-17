@@ -1,4 +1,3 @@
-<img width="1256" height="798" alt="image" src="https://github.com/user-attachments/assets/6f160f52-3fe6-4729-ae8a-d385e7f78532" /><div align="center">
 
 # Veles
 <img width="900" alt="Главная страница Veles" src="https://github.com/user-attachments/assets/27af50d4-b758-4336-b84c-1eebc234806e" />
