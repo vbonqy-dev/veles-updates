@@ -1,17 +1,27 @@
 <div align="center">
   <a href="https://veles-assistant.ru/"><img src="screens/icon.png" width="80" alt="Логотип Veles"></a>
   <h1>Veles</h1>
-  <p><strong>Голосовой ИИ-ассистент для Windows</strong><br>
+  <p><strong>Veles для Windows и Veles Mobile для Android</strong><br>
   Управляйте компьютером, общайтесь с моделями и собирайте свои команды из блоков.</p>
   <p>
-    <a href="https://github.com/vbonqy-dev/veles-updates/releases/latest/download/VelesSetup.exe"><strong>Скачать для Windows · EXE</strong></a>
-    &nbsp; · &nbsp; <a href="https://github.com/vbonqy-dev/veles-updates/releases/latest/download/VelesSetup.zip">ZIP</a>
-    &nbsp; · &nbsp; <a href="https://github.com/vbonqy-dev/veles-updates/releases/latest">Что нового</a>
-    &nbsp; · &nbsp; <a href="https://github.com/vbonqy-dev/veles-updates/releases/latest/download/instrucctions.zip">Инструкции</a>
+    <a href="https://github.com/vbonqy-dev/veles-updates/releases/download/v0.0.26/VelesSetup.exe"><strong>Скачать для Windows · EXE</strong></a>
+    &nbsp; · &nbsp; <a href="https://github.com/vbonqy-dev/veles-updates/releases/download/v0.0.26/VelesSetup.zip">ZIP</a>
+    &nbsp; · &nbsp; <a href="https://github.com/vbonqy-dev/veles-updates/releases/download/android-v0.0.26/Veles-Mobile-0.0.26.apk"><strong>Скачать APK для Android</strong></a>
+    &nbsp; · &nbsp; <a href="https://github.com/vbonqy-dev/veles-updates/releases/tag/v0.0.26">Что нового</a>
+    &nbsp; · &nbsp; <a href="https://veles-assistant.ru/download.html">Инструкции</a>
   </p>
   <img src="screens/home.png" width="100%" alt="Главная Veles с плеером, ближайшими событиями и мониторингом ресурсов">
   <p><a href="https://veles-assistant.ru/">Сайт</a> &nbsp; · &nbsp; <a href="https://veles-assistant.ru/#features">Демонстрации</a> &nbsp; · &nbsp; <a href="https://t.me/VbonqyDeveloper">Канал разработчика</a> &nbsp; · &nbsp; <a href="https://t.me/velesassistant_bot">Ключ и поддержка</a></p>
 </div>
+
+## Veles Mobile · Android 8.0 и новее
+
+- Подключение к работающему Veles на ПК через Tailscale по QR-коду.
+- Отдельный чат с ассистентом и настройки нейросети.
+- Мониторинг нагрузки ПК, входящие уведомления, синхронизация заметок и напоминаний.
+- Импорт событий выбранных календарей и текстовых заметок с разрешения пользователя.
+
+Установите [Veles Mobile](https://github.com/vbonqy-dev/veles-updates/releases/tag/android-v0.0.26), войдите в одну учётную запись Tailscale на обоих устройствах. На ПК откройте **Настройки → Расширения → Подключить телефон**, затем отсканируйте QR-код в Veles Mobile. Обновления APK устанавливайте поверх приложения.
 
 ## Попробуйте голосом или в чате
 
@@ -49,7 +59,7 @@
 
 ## Первый запуск
 
-1. Установите Veles на **Windows 10 или 11, x64**. В ZIP находится тот же установщик.
+1. Установите Veles на **Windows 10 или 11, x64**. 
 2. Войдите в аккаунт и активируйте [ключ подписки](https://t.me/velesassistant_bot). Для запуска и проверки обновлений нужен интернет.
 3. Выберите модель и проверьте подключение. Для облачной модели могут понадобиться отдельный ключ и оплата у провайдера. Для локальной модели понадобится место на диске и достаточно памяти.
 4. Для голосового управления откройте **Настройки → Загрузки**. Установите распознавание речи, выберите микрофон и включите **«Слушать „Велес“»** в голосовых командах. Озвучку ответов можно настроить отдельно в **AI → Голос**.
