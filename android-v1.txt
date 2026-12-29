@@ -1,0 +1,2 @@
+veles-mobile-v1|android|stable|dev.vbonqy.veles|0.0.26|2|1|1|26|1798540963|1801132963|32744997|44e5fda6549ad7bbb60ba35fa2a9203033e22abdb52d0eba79c43aa0e72758d4|Veles-Mobile-0.0.26.apk
+xpBb7iBY76gqJkaZdETygYGksXEH5x06xPF2eyllz3ef32lNRLvYNUfT8esQw0jyqkmbOrPrGb0se5ouF6C1GQ==
