@@ -1,13 +1,13 @@
 <div align="center">
   <a href="https://veles-assistant.ru/"><img src="screens/icon.png" width="80" alt="Логотип Veles"></a>
   <h1>Veles</h1>
-  <p><strong>Veles для Windows и Veles Mobile для Android · 0.0.27-beta-b</strong><br>
+  <p><strong>Veles для Windows · 0.0.27-beta-c · Veles Mobile для Android · 0.0.27-beta-b</strong><br>
   Управляйте компьютером, общайтесь с моделями и собирайте свои команды из блоков.</p>
   <p>
-    <a href="https://github.com/vbonqy-dev/veles-updates/releases/download/v0.0.27-beta-b/VelesSetup.exe"><strong>Скачать для Windows · EXE</strong></a>
-    &nbsp; · &nbsp; <a href="https://github.com/vbonqy-dev/veles-updates/releases/download/v0.0.27-beta-b/VelesSetup.zip">ZIP</a>
+    <a href="https://github.com/vbonqy-dev/veles-updates/releases/download/v0.0.27-beta-c/VelesSetup.exe"><strong>Скачать для Windows · EXE</strong></a>
+    &nbsp; · &nbsp; <a href="https://github.com/vbonqy-dev/veles-updates/releases/download/v0.0.27-beta-c/VelesSetup.zip">ZIP</a>
     &nbsp; · &nbsp; <a href="https://github.com/vbonqy-dev/veles-updates/releases/download/android-v0.0.27-beta-b/Veles-Mobile-0.0.27-beta-b.apk"><strong>Скачать APK для Android</strong></a>
-    &nbsp; · &nbsp; <a href="https://github.com/vbonqy-dev/veles-updates/releases/tag/v0.0.27-beta-b">Что нового</a>
+    &nbsp; · &nbsp; <a href="https://github.com/vbonqy-dev/veles-updates/releases/tag/v0.0.27-beta-c">Что нового</a>
     &nbsp; · &nbsp; <a href="https://veles-assistant.ru/download.html">Инструкции</a>
   </p>
   <p>Предварительная версия может работать нестабильно. Windows предлагает обновление в приложении. На Android бета добровольная. Начиная с beta B приложение предлагает её отдельно от обязательных стабильных обновлений. <a href="https://veles-assistant.ru/news.html#v027-beta-b">Новости и условия тестирования</a> Стабильная 0.0.26 — <a href="https://github.com/vbonqy-dev/veles-updates/releases/download/v0.0.26/VelesSetup.exe">Windows</a> · <a href="https://github.com/vbonqy-dev/veles-updates/releases/download/android-v0.0.26/Veles-Mobile-0.0.26.apk">Android</a></p>
