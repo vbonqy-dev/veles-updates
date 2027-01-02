@@ -1,2 +1,2 @@
-veles-mobile-v1|android|beta|dev.vbonqy.veles|0.0.27-beta-b|4|1|1|26|1798657580|1801249580|32761605|9b32ae7ca841ca40fa69b0073a27e0525be3362783839d799a76ec287e7447ca|Veles-Mobile-0.0.27-beta-b.apk
-7dofjsTmxka/kRBfkNbC2mXOZEenj5chc7RQS+9ntfOKP18BQJPFwe1G99bJeO38+Al95S8QHpnvT7Pt07qehw==
+veles-mobile-v1|android|beta|dev.vbonqy.veles|0.0.27-beta-d|5|1|1|26|1798882966|1801474966|32761549|6abb4d77c7cfe234ff40b0b10ea87701307d49f54221a0357b9c31d83b82c0e6|Veles-Mobile-0.0.27-beta-d.apk
+hEzKmCzzIVaz/ncEZtpcZCPycnazPSqOu2nDCWBmzuQ66XCY37ASl/P8MzEJmrEgXF32hEpIna0QUxFtXE2qQg==
