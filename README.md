@@ -1,16 +1,16 @@
 <div align="center">
   <a href="https://veles-assistant.ru/"><img src="screens/icon.png" width="80" alt="Логотип Veles"></a>
   <h1>Veles</h1>
-  <p><strong>Veles для Windows · 0.0.27-beta-c · Veles Mobile для Android · 0.0.27-beta-b</strong><br>
+  <p><strong>Veles для Windows · 0.0.27-beta-d · Veles Mobile для Android · 0.0.27-beta-d</strong><br>
   Управляйте компьютером, общайтесь с моделями и собирайте свои команды из блоков.</p>
   <p>
-    <a href="https://github.com/vbonqy-dev/veles-updates/releases/download/v0.0.27-beta-c/VelesSetup.exe"><strong>Скачать для Windows · EXE</strong></a>
-    &nbsp; · &nbsp; <a href="https://github.com/vbonqy-dev/veles-updates/releases/download/v0.0.27-beta-c/VelesSetup.zip">ZIP</a>
-    &nbsp; · &nbsp; <a href="https://github.com/vbonqy-dev/veles-updates/releases/download/android-v0.0.27-beta-b/Veles-Mobile-0.0.27-beta-b.apk"><strong>Скачать APK для Android</strong></a>
-    &nbsp; · &nbsp; <a href="https://github.com/vbonqy-dev/veles-updates/releases/tag/v0.0.27-beta-c">Что нового</a>
+    <a href="https://github.com/vbonqy-dev/veles-updates/releases/download/v0.0.27-beta-d/VelesSetup.exe"><strong>Скачать для Windows · EXE</strong></a>
+    &nbsp; · &nbsp; <a href="https://github.com/vbonqy-dev/veles-updates/releases/download/v0.0.27-beta-d/VelesSetup.zip">ZIP</a>
+    &nbsp; · &nbsp; <a href="https://github.com/vbonqy-dev/veles-updates/releases/download/android-v0.0.27-beta-d/Veles-Mobile-0.0.27-beta-d.apk"><strong>Скачать APK для Android</strong></a>
+    &nbsp; · &nbsp; <a href="https://github.com/vbonqy-dev/veles-updates/releases/tag/v0.0.27-beta-d">Что нового</a>
     &nbsp; · &nbsp; <a href="https://veles-assistant.ru/download.html">Инструкции</a>
   </p>
-  <p>Предварительная версия может работать нестабильно. Windows предлагает обновление в приложении. На Android бета добровольная. Начиная с beta B приложение предлагает её отдельно от обязательных стабильных обновлений. <a href="https://veles-assistant.ru/news.html#v027-beta-b">Новости и условия тестирования</a> Стабильная 0.0.26 — <a href="https://github.com/vbonqy-dev/veles-updates/releases/download/v0.0.26/VelesSetup.exe">Windows</a> · <a href="https://github.com/vbonqy-dev/veles-updates/releases/download/android-v0.0.26/Veles-Mobile-0.0.26.apk">Android</a></p>
+  <p>Предварительная версия может работать нестабильно. Windows предлагает обновление в приложении. На Android бета добровольная. Начиная с beta B приложение предлагает её отдельно от обязательных стабильных обновлений. <a href="https://veles-assistant.ru/news.html#v027-beta-d">Новости и условия тестирования</a> Стабильная 0.0.26 — <a href="https://github.com/vbonqy-dev/veles-updates/releases/download/v0.0.26/VelesSetup.exe">Windows</a> · <a href="https://github.com/vbonqy-dev/veles-updates/releases/download/android-v0.0.26/Veles-Mobile-0.0.26.apk">Android</a></p>
   <img src="screens/home.png" width="100%" alt="Главная Veles с плеером, ближайшими событиями и мониторингом ресурсов">
   <p><a href="https://veles-assistant.ru/">Сайт</a> &nbsp; · &nbsp; <a href="https://veles-assistant.ru/#features">Демонстрации</a> &nbsp; · &nbsp; <a href="https://t.me/VbonqyDeveloper">Канал разработчика</a> &nbsp; · &nbsp; <a href="https://t.me/velesassistant_bot">Ключ и поддержка</a></p>
 </div>
@@ -22,7 +22,9 @@
 - Мониторинг нагрузки ПК, системные уведомления, синхронизация заметок и напоминаний.
 - Импорт текущих и будущих событий на 30 дней из доступных календарей с разрешения пользователя. Отправляйте текст заметок через «Поделиться».
 
-Установите [Veles Mobile](https://github.com/vbonqy-dev/veles-updates/releases/download/android-v0.0.27-beta-b/Veles-Mobile-0.0.27-beta-b.apk), войдите в одну учётную запись Tailscale на обоих устройствах. На ПК откройте **Настройки → Расширения → Veles Mobile → Подключить телефон**, затем отсканируйте QR-код в Veles Mobile. Обновления APK устанавливайте поверх приложения.
+Установите [Veles Mobile](https://github.com/vbonqy-dev/veles-updates/releases/download/android-v0.0.27-beta-d/Veles-Mobile-0.0.27-beta-d.apk), войдите в одну учётную запись Tailscale на обоих устройствах. На ПК откройте **Настройки → Расширения → Veles Mobile → Подключить телефон**, затем отсканируйте QR-код в Veles Mobile. Обновления APK устанавливайте поверх приложения.
+
+В beta D улучшил распознавание обращения «Велес», исправил наложение карточек главного экрана и отправку снимков с нескольких мониторов. В Veles Mobile сократил число записей на диск при обновлении показателей ПК. Чтобы разрешить сопряжённому телефону команды, снимки и передачу файлов без подтверждений, выберите «Самостоятельный» для Veles Mobile на ПК. Общие ограничения доступа сохраняются.
 
 ## Попробуйте голосом или в чате
 
